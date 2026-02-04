@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AddMaster", "AddMaster.csproj", "{BECDAA20-6A9E-4778-B494-4D98796650EF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BECDAA20-6A9E-4778-B494-4D98796650EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BECDAA20-6A9E-4778-B494-4D98796650EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BECDAA20-6A9E-4778-B494-4D98796650EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BECDAA20-6A9E-4778-B494-4D98796650EF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
